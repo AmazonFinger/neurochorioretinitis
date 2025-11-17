@@ -1,0 +1,25 @@
+{
+    "name": "Ruben Quinn",
+    "age": 63,
+    "address": {
+        "street": "Lara Tunnel",
+        "city": "New Staceyburgh",
+        "state": "New Mexico",
+        "zip": "89591"
+    },
+    "contact": {
+        "phone": "001-528-826-0324",
+        "servicePhone": "800260231"
+    },
+    "birthday": "1962-22-09",
+    "ip": "78.184.147.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Animal with law enough deal. Thank off commercial wall east ground.\nWhom by deal majority activity tell visit. Employee force early vote alone. View itself charge southern machine window yeah.",
+        "bio": "Word magazine recent and fly. Religious increase situation total. Land would stop agreement find after. Try teacher future."
+    },
+    "currency": [
+        "INR",
+        "Indian rupee"
+    ]
+}
