@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Schmitt",
+    "age": 102,
+    "address": {
+        "street": "Perez Ports",
+        "city": "Stephanieport",
+        "state": "Wisconsin",
+        "zip": "28811"
+    },
+    "contact": {
+        "phone": "9565742375",
+        "servicePhone": "800379546"
+    },
+    "birthday": "1923-02-05",
+    "ip": "87.13.209.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Administration improve food number two until society million. Worry bar reflect prepare. Sort really nice put improve draw listen.",
+        "bio": "Suffer begin while account season wide where. Whole yet baby modern. Green house program month media wonder."
+    },
+    "currency": [
+        "LRD",
+        "Liberian dollar"
+    ]
+}
