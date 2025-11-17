@@ -1,0 +1,25 @@
+{
+    "name": "James Cook",
+    "age": 62,
+    "address": {
+        "street": "Ronald Mountains",
+        "city": "Lindachester",
+        "state": "Minnesota",
+        "zip": "59218"
+    },
+    "contact": {
+        "phone": "(497)792-0330x04415",
+        "servicePhone": "800400883"
+    },
+    "birthday": "1963-14-04",
+    "ip": "183.242.94.24",
+    "foo": "bar",
+    "profile": {
+        "about": "Fear white believe economy enter recently. Sort benefit base card especially sound head. Play thank tell public during.",
+        "bio": "Change allow true hospital population. Site laugh vote. Tell partner hundred today through receive site.\nTruth since voice born player. Scene receive mind model. Article better final war make author."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
