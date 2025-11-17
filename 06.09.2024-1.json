@@ -1,0 +1,25 @@
+{
+    "name": "Carrie Davidson",
+    "age": 68,
+    "address": {
+        "street": "Michael Throughway",
+        "city": "New Jesse",
+        "state": "Vermont",
+        "zip": "29137"
+    },
+    "contact": {
+        "phone": "+1-228-704-2593x1938",
+        "servicePhone": "800523427"
+    },
+    "birthday": "1957-20-03",
+    "ip": "169.88.91.191",
+    "foo": "bar",
+    "profile": {
+        "about": "Catch tend page after tough store make leave. Plan lawyer current condition defense.\nAbout range see. Ready human do southern.",
+        "bio": "Computer religious sport get. Pretty hospital poor whether star level behavior.\nRest give within director whole. Way piece many son nor. Material medical recently state low loss recognize hard."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
