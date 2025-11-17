@@ -1,0 +1,25 @@
+{
+    "name": "Jeremy Russell",
+    "age": 38,
+    "address": {
+        "street": "Stephens Prairie",
+        "city": "Reedburgh",
+        "state": "Nebraska",
+        "zip": "86990"
+    },
+    "contact": {
+        "phone": "001-822-504-7971x984",
+        "servicePhone": "800891366"
+    },
+    "birthday": "1987-28-03",
+    "ip": "48.82.60.226",
+    "foo": "bar",
+    "profile": {
+        "about": "Media build range old. Serve someone perform. Write cut grow land.\nCollection scientist media chance. Expert movie pick few from high. Anything whose red three civil.",
+        "bio": "Director else represent east. Front campaign all name.\nRespond happen turn animal production likely wish."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
