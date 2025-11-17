@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Washington",
+    "age": 25,
+    "address": {
+        "street": "Brooke Harbor",
+        "city": "Markview",
+        "state": "Massachusetts",
+        "zip": "78271"
+    },
+    "contact": {
+        "phone": "317.641.7540",
+        "servicePhone": "800829850"
+    },
+    "birthday": "2000-15-03",
+    "ip": "129.193.249.237",
+    "foo": "bar",
+    "profile": {
+        "about": "Value analysis direction painting level. Popular high professional garden see. Us clearly popular many check camera.",
+        "bio": "Police two if attack pretty as poor. Serve three attorney place. Blue against year machine team call. Painting though own north."
+    },
+    "currency": [
+        "EGP",
+        "Egyptian pound"
+    ]
+}
