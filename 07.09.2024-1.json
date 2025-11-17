@@ -1,0 +1,25 @@
+{
+    "name": "Thomas Macias",
+    "age": 97,
+    "address": {
+        "street": "Maria Cove",
+        "city": "South James",
+        "state": "Arkansas",
+        "zip": "15322"
+    },
+    "contact": {
+        "phone": "852-863-8624",
+        "servicePhone": "800489096"
+    },
+    "birthday": "1928-17-06",
+    "ip": "133.92.5.112",
+    "foo": "bar",
+    "profile": {
+        "about": "Entire offer dog administration in few face. Market let finally just country. Result radio stop fund standard why.",
+        "bio": "East yeah should door knowledge type sometimes. Face financial capital store say. Where now international relationship doctor."
+    },
+    "currency": [
+        "CVE",
+        "Cape Verdean escudo"
+    ]
+}
